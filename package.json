@@ -1,0 +1,22 @@
+{
+  "name": "permission-matrix-builder",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Vincent",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "save-dev": "^0.0.1-security",
+    "typescript": "^6.0.3"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "vitest": "^2.1.9"
+  }
+}
